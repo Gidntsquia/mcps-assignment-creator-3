@@ -26,21 +26,27 @@
   "rubric": [
     {
       "criterion": "Claim",
-      "meets": "States how wolf numbers affect moose numbers in one clear sentence.",
-      "partly": "States a relationship but it is unclear or only half right.",
-      "not_yet": "No claim, or the claim does not answer the question."
+      "levels": [
+        "States how wolf numbers affect moose numbers in one clear sentence.",
+        "States a relationship but it is unclear or only half right.",
+        "No claim, or the claim does not answer the question."
+      ]
     },
     {
       "criterion": "Evidence",
-      "meets": "Uses at least two pairs of numbers from the table that support the claim.",
-      "partly": "Uses one pair of numbers, or numbers that do not match the claim.",
-      "not_yet": "Uses no data from the table."
+      "levels": [
+        "Uses at least two pairs of numbers from the table that support the claim.",
+        "Uses one pair of numbers, or numbers that do not match the claim.",
+        "Uses no data from the table."
+      ]
     },
     {
       "criterion": "Reasoning",
-      "meets": "Explains the predator and prey link and ties it back to the evidence.",
-      "partly": "Mentions predators or prey but does not connect it to the data.",
-      "not_yet": "No scientific reason is given."
+      "levels": [
+        "Explains the predator and prey link and ties it back to the evidence.",
+        "Mentions predators or prey but does not connect it to the data.",
+        "No scientific reason is given."
+      ]
     }
   ]
 }

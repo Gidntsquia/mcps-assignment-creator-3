@@ -68,7 +68,7 @@ for (const t of TYPES) {
       assert.doesNotMatch(text, /Grading category|Answer Key|Rubric/);
       for (const it of a.items || []) assert.ok(!text.includes(it.answer), `answer shown: ${it.answer}`);
       if (a.answer_key) for (const v of Object.values(a.answer_key)) assert.ok(!text.includes(v));
-      if (a.rubric) for (const row of a.rubric) assert.ok(!text.includes(row.meets));
+      if (a.rubric) for (const row of a.rubric) for (const c of row.levels) assert.ok(!text.includes(c), c);
     }
   });
 
@@ -86,7 +86,7 @@ for (const t of TYPES) {
       assert.ok(text.includes(`Standard:`) && text.includes(a.standard));
       for (const it of a.items || []) assert.ok(text.includes(it.answer), it.answer);
       if (a.answer_key) for (const v of Object.values(a.answer_key)) assert.ok(text.includes(v));
-      if (a.rubric) for (const row of a.rubric) assert.ok(text.includes(row.meets) && text.includes(row.not_yet));
+      if (a.rubric) for (const row of a.rubric) for (const c of [row.criterion, ...row.levels]) assert.ok(text.includes(c), c);
     }
   });
 }

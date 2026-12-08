@@ -52,21 +52,27 @@
   "rubric": [
     {
       "criterion": "Data table",
-      "meets": "All masses and changes are recorded with units and the math is right.",
-      "partly": "Most masses are recorded, or one change in mass is wrong.",
-      "not_yet": "Table is missing more than half of the measurements."
+      "levels": [
+        "All masses and changes are recorded with units and the math is right.",
+        "Most masses are recorded, or one change in mass is wrong.",
+        "Table is missing more than half of the measurements."
+      ]
     },
     {
       "criterion": "Explanation using the cell membrane",
-      "meets": "Says water moved across the membrane toward more salt and links this to the mass change.",
-      "partly": "Says water moved but does not connect it to the membrane or to the data.",
-      "not_yet": "Does not explain why the mass changed."
+      "levels": [
+        "Says water moved across the membrane toward more salt and links this to the mass change.",
+        "Says water moved but does not connect it to the membrane or to the data.",
+        "Does not explain why the mass changed."
+      ]
     },
     {
       "criterion": "Controlled variable",
-      "meets": "Names a variable kept the same and says why it mattered.",
-      "partly": "Names a variable but does not say why.",
-      "not_yet": "Does not name a variable kept the same."
+      "levels": [
+        "Names a variable kept the same and says why it mattered.",
+        "Names a variable but does not say why.",
+        "Does not name a variable kept the same."
+      ]
     }
   ]
 }

@@ -51,13 +51,11 @@
       "description": "Rubric rows for the teacher page. The column headings Meets, Partly meets and Not yet are fixed in the template.",
       "items": {
         "type": "object",
-        "required": ["criterion", "meets", "partly", "not_yet"],
+        "required": ["criterion", "levels"],
         "additionalProperties": false,
         "properties": {
           "criterion": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true, "description": "What is scored." },
-          "meets": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true },
-          "partly": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true },
-          "not_yet": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true }
+          "levels": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true }, "description": "Three cells in order: meets, partly meets, not yet." }
         }
       }
     },

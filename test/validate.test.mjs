@@ -26,7 +26,7 @@ const caps = [
   ['answer choice', 'worksheet', (a) => a.items[0].choices, 1, 20],
   ['answer-key entry', 'worksheet', (a) => a.items[1], 'answer', 40],
   ['lab step', 'lab', (a) => a.steps, 0, 30],
-  ['rubric cell', 'lab', (a) => a.rubric[0], 'meets', 25],
+  ['rubric cell', 'lab', (a) => a.rubric[0].levels, 0, 25],
   ['scenario', 'cer', (a) => a, 'scenario', 40],
   ['CER key', 'cer', (a) => a.answer_key, 'claim', 40],
 ];
@@ -77,8 +77,8 @@ test('points, due dates and other unknown fields are rejected', () => {
 test('missing required fields are named', () => {
   const a = fixture('lab');
   delete a.steps;
-  delete a.rubric[1].meets;
-  assert.deepEqual(paths(validate(a)).sort(), ['rubric[1].meets', 'steps']);
+  delete a.rubric[1].levels;
+  assert.deepEqual(paths(validate(a)).sort(), ['rubric[1].levels', 'steps']);
 });
 
 test('an unknown type is rejected', () => {
@@ -154,7 +154,7 @@ test('each cap is exact: one word over fails and names the field, at the cap pas
   const cases = [
     ['lab', (a, v) => (a.steps[1] = v), 'steps[1]', 30],
     ['quiz', (a, v) => (a.items[0].choices[1] = v), 'items[0].choices[1]', 20],
-    ['quiz', (a, v) => (a.rubric[1].not_yet = v), 'rubric[1].not_yet', 25],
+    ['quiz', (a, v) => (a.rubric[1].levels[2] = v), 'rubric[1].levels[2]', 25],
     ['cer', (a, v) => (a.scenario = v), 'scenario', 40],
     ['cer', (a, v) => (a.answer_key.evidence = v), 'answer_key.evidence', 40],
     ['worksheet', (a, v) => (a.items[2].prompt = v), 'items[2].prompt', 45],
@@ -167,4 +167,13 @@ test('each cap is exact: one word over fails and names the field, at the cap pas
     set(at, w(cap));
     assert.deepEqual(validate(at), [], `${path} at ${cap}`);
   }
+});
+
+test('a rubric row needs exactly three levels: meets, partly meets, not yet', () => {
+  const short = fixture('quiz');
+  short.rubric[0].levels.pop();
+  assert.deepEqual(paths(validate(short)), ['rubric[0].levels']);
+  const long = fixture('quiz');
+  long.rubric[0].levels.push('Extra level.');
+  assert.deepEqual(paths(validate(long)), ['rubric[0].levels']);
 });

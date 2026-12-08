@@ -33,15 +33,19 @@
   "rubric": [
     {
       "criterion": "Calculation (question 4)",
-      "meets": "Uses a = F / m with the right numbers and units and gets 3 m/s squared.",
-      "partly": "Sets up a = F / m but makes a math or unit mistake.",
-      "not_yet": "Does not use force and mass to find acceleration."
+      "levels": [
+        "Uses a = F / m with the right numbers and units and gets 3 m/s squared.",
+        "Sets up a = F / m but makes a math or unit mistake.",
+        "Does not use force and mass to find acceleration."
+      ]
     },
     {
       "criterion": "Explanation (question 5)",
-      "meets": "Says the hand no longer pushes, names inertia, and says gravity slows the ball.",
-      "partly": "Says the student is wrong and names one of inertia or gravity.",
-      "not_yet": "Agrees with the student or gives no reason."
+      "levels": [
+        "Says the hand no longer pushes, names inertia, and says gravity slows the ball.",
+        "Says the student is wrong and names one of inertia or gravity.",
+        "Agrees with the student or gives no reason."
+      ]
     }
   ]
 }
