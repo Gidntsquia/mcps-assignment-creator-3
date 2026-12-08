@@ -5,8 +5,8 @@ Montgomery County Public Schools: worksheets, lab investigations, quizzes and CE
 tasks. The AI fills short fields only, and every field is checked for AI-sounding wording before anything is
 written.
 
-**Status: phase 1 of 3.** The data, the schema, the hand-written example assignments and the two checkers are
-built. The renderer (HTML and Word files), the driver script and the skill itself come in the next phases.
+**Status: phase 2 of 3.** The data, the schema, the hand-written example assignments, the two checkers and the
+renderer (printable HTML and Word files) are built. The driver script and the skill itself come in phase 3.
 
 ## What is here
 
@@ -19,6 +19,9 @@ built. The renderer (HTML and Word files), the driver script and the skill itsel
 | `fixtures/*.json` | One clean assignment of each type, written by hand. |
 | `scripts/validate.mjs` | Checks an assignment against the schema, the word caps and the curriculum. |
 | `scripts/flag.mjs` | Finds every AI tell in an assignment. |
+| `scripts/render.mjs` | Writes the student sheet and the teacher page, each as HTML and as a Word file, from an assignment JSON. No AI call. |
+| `lib/template.mjs` | All fixed wording on the pages (headings, directions, the name/date/period line, box labels). A test runs it through the flagger. |
+| `lib/pages.mjs`, `lib/html.mjs`, `lib/docx.mjs`, `lib/zip.mjs` | The page layout, its HTML and Word output, and a small zip writer for .docx (no npm packages). |
 
 ## Install and run
 
@@ -30,7 +33,24 @@ node scripts/validate.mjs fixtures/lab.json
 node scripts/flag.mjs fixtures/lab.json
 ```
 
-Both scripts exit 0 when the file is clean. Otherwise they print one line per problem, starting with the field
+```sh
+node scripts/render.mjs fixtures/lab.json out/lab
+```
+
+This writes four files into `out/lab`:
+
+- `assignment.html` and `assignment.docx`: the student sheet. Title, a name/date/period line, the items and room
+  to write. No points, due date or question count.
+- `answer-key.html` and `answer-key.docx`: the teacher page. A box with the grading category (from the MCPS
+  grading rules), estimated time in minutes, unit, NGSS standard and grade; then the answer key; then the rubric
+  for labs, quizzes and CER tasks.
+
+Open the HTML in a browser and use Print to get a PDF; the pages are black on white at letter size. Upload the
+`.docx` to Google Drive and open it with Google Docs to edit there. To change an assignment, edit the JSON and run
+`render.mjs` again. A file that is missing fields is refused; a hand edit that goes over a word cap only prints a
+warning, so a teacher can still print it.
+
+The validator and flagger exit 0 when the file is clean. Otherwise they print one line per problem, starting with the field
 path (for example `items[2].prompt: has 51 words; a question or prompt may have at most 45`), and exit 1.
 
 ## Word caps on AI-written fields
