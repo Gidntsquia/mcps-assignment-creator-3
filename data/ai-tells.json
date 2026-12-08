@@ -1,0 +1,546 @@
+[
+  {
+    "id": "delve",
+    "kind": "word",
+    "pattern": "\\bdelv(?:e|es|ed|ing)\\b",
+    "why": "Classic AI verb; teachers say look at or study.",
+    "plain": "Look at",
+    "example": "We will delve into cells."
+  },
+  {
+    "id": "fascinating",
+    "kind": "word",
+    "pattern": "\\bfascinat(?:e|es|ed|ing)\\b",
+    "why": "Tells the student how to feel instead of asking a question.",
+    "plain": "(cut it)",
+    "example": "Cells are fascinating."
+  },
+  {
+    "id": "crucial",
+    "kind": "word",
+    "pattern": "\\bcrucial(?:ly)?\\b",
+    "why": "Inflated importance word.",
+    "plain": "important, or cut it",
+    "example": "Water is crucial for life."
+  },
+  {
+    "id": "tapestry",
+    "kind": "word",
+    "pattern": "\\btapestr(?:y|ies)\\b",
+    "why": "Decorative metaphor no teacher writes on a worksheet.",
+    "plain": "(cut it)",
+    "example": "the rich tapestry of life"
+  },
+  {
+    "id": "intricate",
+    "kind": "word",
+    "pattern": "\\bintricate(?:ly)?\\b",
+    "why": "Decorative adjective.",
+    "plain": "detailed, or cut it",
+    "example": "an intricate system"
+  },
+  {
+    "id": "vibrant",
+    "kind": "word",
+    "pattern": "\\bvibrant\\b",
+    "why": "Decorative adjective.",
+    "plain": "(cut it)",
+    "example": "a vibrant ecosystem"
+  },
+  {
+    "id": "embark",
+    "kind": "word",
+    "pattern": "\\bembark(?:s|ed|ing)?\\b",
+    "why": "Journey framing.",
+    "plain": "start",
+    "example": "Embark on a lab."
+  },
+  {
+    "id": "journey",
+    "kind": "word",
+    "pattern": "\\bjourneys?\\b",
+    "why": "Learning-as-journey framing.",
+    "plain": "(cut it)",
+    "example": "your journey through cells"
+  },
+  {
+    "id": "realm",
+    "kind": "word",
+    "pattern": "\\brealms?\\b",
+    "why": "Fantasy word for a topic.",
+    "plain": "topic, area",
+    "example": "the realm of physics"
+  },
+  {
+    "id": "unlock",
+    "kind": "word",
+    "pattern": "\\bunlock(?:s|ed|ing)?\\b",
+    "why": "Hype verb.",
+    "plain": "learn, find",
+    "example": "unlock the answer"
+  },
+  {
+    "id": "unleash",
+    "kind": "word",
+    "pattern": "\\bunleash(?:es|ed|ing)?\\b",
+    "why": "Hype verb.",
+    "plain": "use",
+    "example": "unleash your curiosity"
+  },
+  {
+    "id": "harness",
+    "kind": "word",
+    "pattern": "\\bharness(?:es|ed|ing)?\\b",
+    "why": "Hype verb outside of physical harnesses.",
+    "plain": "use",
+    "example": "harness the power of the sun"
+  },
+  {
+    "id": "foster",
+    "kind": "word",
+    "pattern": "\\bfoster(?:s|ed|ing)?\\b",
+    "why": "Education-brochure verb.",
+    "plain": "build, help",
+    "example": "to foster understanding"
+  },
+  {
+    "id": "leverage",
+    "kind": "word",
+    "pattern": "\\bleverag(?:e|es|ed|ing)\\b",
+    "why": "Business word.",
+    "plain": "use",
+    "example": "leverage your data"
+  },
+  {
+    "id": "robust",
+    "kind": "word",
+    "pattern": "\\brobust\\b",
+    "why": "Business word.",
+    "plain": "strong",
+    "example": "a robust claim"
+  },
+  {
+    "id": "seamless",
+    "kind": "word",
+    "pattern": "\\bseamless(?:ly)?\\b",
+    "why": "Marketing word.",
+    "plain": "(cut it)",
+    "example": "a seamless process"
+  },
+  {
+    "id": "pivotal",
+    "kind": "word",
+    "pattern": "\\bpivotal\\b",
+    "why": "Inflated importance word.",
+    "plain": "important, or cut it",
+    "example": "a pivotal moment"
+  },
+  {
+    "id": "testament",
+    "kind": "word",
+    "pattern": "\\btestament\\b",
+    "why": "\"A testament to\" padding.",
+    "plain": "(cut it)",
+    "example": "a testament to evolution"
+  },
+  {
+    "id": "showcase",
+    "kind": "word",
+    "pattern": "\\bshowcas(?:e|es|ed|ing)\\b",
+    "why": "Marketing verb.",
+    "plain": "show",
+    "example": "showcase your work"
+  },
+  {
+    "id": "navigate",
+    "kind": "word",
+    "pattern": "\\bnavigat(?:e|es|ed|ing)\\b",
+    "why": "Metaphor for dealing with something.",
+    "plain": "work through, use",
+    "example": "navigate the data"
+  },
+  {
+    "id": "landscape",
+    "kind": "word",
+    "pattern": "\\blandscapes?\\b",
+    "why": "Metaphor for a field or topic (fine only for real land).",
+    "plain": "(cut it)",
+    "example": "the science landscape"
+  },
+  {
+    "id": "multifaceted",
+    "kind": "word",
+    "pattern": "\\bmulti-?faceted\\b",
+    "why": "Inflated adjective.",
+    "plain": "has many parts",
+    "example": "a multifaceted topic"
+  },
+  {
+    "id": "myriad",
+    "kind": "word",
+    "pattern": "\\bmyriad\\b",
+    "why": "Inflated word for many.",
+    "plain": "many",
+    "example": "a myriad of organisms"
+  },
+  {
+    "id": "plethora",
+    "kind": "word",
+    "pattern": "\\bplethora\\b",
+    "why": "Inflated word for many.",
+    "plain": "many",
+    "example": "a plethora of rocks"
+  },
+  {
+    "id": "captivating",
+    "kind": "word",
+    "pattern": "\\bcaptivat(?:e|es|ed|ing)\\b",
+    "why": "Tells the student how to feel.",
+    "plain": "(cut it)",
+    "example": "a captivating process"
+  },
+  {
+    "id": "intriguing",
+    "kind": "word",
+    "pattern": "\\bintrigu(?:e|es|ed|ing)\\b",
+    "why": "Tells the student how to feel.",
+    "plain": "(cut it)",
+    "example": "an intriguing question"
+  },
+  {
+    "id": "remarkable",
+    "kind": "word",
+    "pattern": "\\bremarkabl(?:e|y)\\b",
+    "why": "Hype adjective.",
+    "plain": "(cut it)",
+    "example": "a remarkable cell"
+  },
+  {
+    "id": "incredible",
+    "kind": "word",
+    "pattern": "\\bincredibl(?:e|y)\\b",
+    "why": "Hype adjective.",
+    "plain": "(cut it)",
+    "example": "incredible forces"
+  },
+  {
+    "id": "amazing",
+    "kind": "word",
+    "pattern": "\\bamaz(?:e|es|ed|ing|ingly)\\b",
+    "why": "Hype adjective.",
+    "plain": "(cut it)",
+    "example": "amazing waves"
+  },
+  {
+    "id": "awe",
+    "kind": "word",
+    "pattern": "\\bawe(?:-inspiring|some)?\\b",
+    "why": "Hype adjective.",
+    "plain": "(cut it)",
+    "example": "an awe-inspiring view"
+  },
+  {
+    "id": "symphony",
+    "kind": "word",
+    "pattern": "\\bsymphon(?:y|ies)\\b",
+    "why": "Decorative metaphor.",
+    "plain": "(cut it)",
+    "example": "a symphony of organs"
+  },
+  {
+    "id": "elevate",
+    "kind": "word",
+    "pattern": "\\belevat(?:e|es|ed|ing)\\b",
+    "why": "Hype verb (fine only for height).",
+    "plain": "raise, improve",
+    "example": "elevate your answer"
+  },
+  {
+    "id": "empower",
+    "kind": "word",
+    "pattern": "\\bempower(?:s|ed|ing|ment)?\\b",
+    "why": "Brochure verb.",
+    "plain": "help",
+    "example": "empower students"
+  },
+  {
+    "id": "ever-evolving",
+    "kind": "word",
+    "pattern": "\\bever-(?:evolving|changing|growing)\\b",
+    "why": "Filler compound adjective.",
+    "plain": "(cut it)",
+    "example": "an ever-evolving field"
+  },
+  {
+    "id": "cutting-edge",
+    "kind": "word",
+    "pattern": "\\b(?:cutting-edge|game-?chang(?:er|ing)|groundbreaking)\\b",
+    "why": "Hype adjective.",
+    "plain": "new",
+    "example": "cutting-edge research"
+  },
+  {
+    "id": "unravel",
+    "kind": "word",
+    "pattern": "\\bunravel(?:s|ed|ing|led|ling)?\\b",
+    "why": "Mystery framing.",
+    "plain": "figure out",
+    "example": "unravel the puzzle"
+  },
+  {
+    "id": "adventure",
+    "kind": "word",
+    "pattern": "\\badventures?\\b",
+    "why": "Learning-as-adventure framing.",
+    "plain": "(cut it)",
+    "example": "a science adventure"
+  },
+  {
+    "id": "quest",
+    "kind": "word",
+    "pattern": "\\bquests?\\b",
+    "why": "Learning-as-quest framing.",
+    "plain": "(cut it)",
+    "example": "your quest for answers"
+  },
+  {
+    "id": "superpower",
+    "kind": "word",
+    "pattern": "\\bsuper-?powers?\\b",
+    "why": "Cute framing.",
+    "plain": "(cut it)",
+    "example": "Cells have a superpower."
+  },
+  {
+    "id": "engaging",
+    "kind": "word",
+    "pattern": "\\bengaging\\b|\\bengage with\\b",
+    "why": "Brochure word for interesting.",
+    "plain": "(cut it)",
+    "example": "an engaging activity"
+  },
+  {
+    "id": "moreover",
+    "kind": "word",
+    "pattern": "\\b(?:moreover|furthermore)\\b",
+    "why": "Essay connector no worksheet needs.",
+    "plain": "also, or cut it",
+    "example": "Moreover, the data shows it."
+  },
+  {
+    "id": "notably",
+    "kind": "word",
+    "pattern": "\\bnotably\\b",
+    "why": "Essay connector.",
+    "plain": "(cut it)",
+    "example": "Notably, the moose fell."
+  },
+  {
+    "id": "vital",
+    "kind": "word",
+    "pattern": "\\bvital(?:ly)?\\b",
+    "why": "Inflated importance word.",
+    "plain": "needed, important",
+    "example": "Water is vital."
+  },
+  {
+    "id": "dive-into",
+    "kind": "word",
+    "pattern": "\\b(?:dive|diving|dives) (?:into|deeper|in)\\b|\\bdeep dive\\b",
+    "why": "Swimming metaphor for studying.",
+    "plain": "look at, study",
+    "example": "Dive into the data."
+  },
+  {
+    "id": "plays-a-role",
+    "kind": "phrase",
+    "pattern": "\\bplays? an? (?:key|vital|crucial|pivotal|important|significant|essential) role\\b",
+    "why": "Stock padding phrase.",
+    "plain": "State what it does.",
+    "example": "Mitochondria play a key role in energy."
+  },
+  {
+    "id": "important-to-note",
+    "kind": "phrase",
+    "pattern": "\\bit(?:\\x27s| is) (?:important|worth|crucial) (?:to note|noting|to remember)\\b",
+    "why": "Throat-clearing.",
+    "plain": "(cut it)",
+    "example": "It is important to note that cells divide."
+  },
+  {
+    "id": "in-todays-world",
+    "kind": "phrase",
+    "pattern": "\\bin today\\x27s (?:world|society|fast-paced)\\b",
+    "why": "Stock opener.",
+    "plain": "(cut it)",
+    "example": "In today's world, energy matters."
+  },
+  {
+    "id": "secrets-of",
+    "kind": "phrase",
+    "pattern": "\\b(?:secrets|mysteries|wonders|marvels) of\\b",
+    "why": "Mystery framing.",
+    "plain": "(cut it)",
+    "example": "the secrets of the ocean"
+  },
+  {
+    "id": "young-scientists",
+    "kind": "phrase",
+    "pattern": "\\b(?:young|budding|future|little) scientists?\\b",
+    "why": "Talking down to students.",
+    "plain": "students, or cut it",
+    "example": "Hello, young scientists."
+  },
+  {
+    "id": "curious-minds",
+    "kind": "phrase",
+    "pattern": "\\bcurious minds?\\b",
+    "why": "Brochure phrase.",
+    "plain": "(cut it)",
+    "example": "for curious minds"
+  },
+  {
+    "id": "hands-on",
+    "kind": "phrase",
+    "pattern": "\\bhands-on (?:adventure|journey|experience|exploration)\\b",
+    "why": "Brochure phrase.",
+    "plain": "lab, activity",
+    "example": "a hands-on adventure"
+  },
+  {
+    "id": "praise",
+    "kind": "phrase",
+    "pattern": "\\b(?:great job|well done|you\\x27ve got this|you got this|good luck|have fun|happy (?:learning|exploring|experimenting))\\b",
+    "why": "Cheerleading; no teacher writes this on a sheet.",
+    "plain": "(cut it)",
+    "example": "Great job on this lab."
+  },
+  {
+    "id": "lets-explore",
+    "kind": "opener",
+    "pattern": "\\blet\\x27s (?:explore|delve|dive|discover|take a (?:look|closer look)|learn|investigate|find out|get started|begin)\\b",
+    "why": "Chatty opener.",
+    "plain": "Start with the task.",
+    "example": "Let's explore the cell."
+  },
+  {
+    "id": "imagine",
+    "kind": "opener",
+    "pattern": "(?:^|[.!?]\\s+)imagine\\b",
+    "why": "Scene-setting opener.",
+    "plain": "Give the facts of the situation.",
+    "example": "Imagine you are a cell."
+  },
+  {
+    "id": "ever-wondered",
+    "kind": "opener",
+    "pattern": "\\b(?:have you ever|ever) wondered\\b",
+    "why": "Hook question opener.",
+    "plain": "(cut it)",
+    "example": "Have you ever wondered why?"
+  },
+  {
+    "id": "welcome",
+    "kind": "opener",
+    "pattern": "\\b(?:welcome to|get ready to|are you ready)\\b",
+    "why": "Cheerleading opener.",
+    "plain": "(cut it)",
+    "example": "Welcome to the lab."
+  },
+  {
+    "id": "in-this-activity",
+    "kind": "opener",
+    "pattern": "\\bin this (?:activity|worksheet|lab|lesson|assignment|task),? (?:you|we) will\\b",
+    "why": "Announces the assignment instead of doing it.",
+    "plain": "Start with the task.",
+    "example": "In this activity, you will test salt water."
+  },
+  {
+    "id": "in-conclusion",
+    "kind": "closer",
+    "pattern": "\\bin (?:conclusion|summary)\\b|\\bto sum (?:it )?up\\b",
+    "why": "Essay closer.",
+    "plain": "(cut it)",
+    "example": "In conclusion, cells matter."
+  },
+  {
+    "id": "remember",
+    "kind": "closer",
+    "pattern": "(?:^|[.!?]\\s+)(?:remember|keep in mind|don\\x27t forget)\\b",
+    "why": "Reminder closer that adds nothing.",
+    "plain": "(cut it)",
+    "example": "Remember, cells are small."
+  },
+  {
+    "id": "overall",
+    "kind": "closer",
+    "pattern": "(?:^|[.!?]\\s+)(?:overall|ultimately|in the end),",
+    "why": "Summing-up closer.",
+    "plain": "(cut it)",
+    "example": "Overall, the data shows a trend."
+  },
+  {
+    "id": "em-dash",
+    "kind": "structure",
+    "pattern": "\\u2014|\\s--\\s|\\s\\u2013\\s",
+    "why": "Em dash (or a dash used like one); the most common machine tell.",
+    "plain": "Use a period, comma or parentheses.",
+    "example": "Cells — tiny units — make up life."
+  },
+  {
+    "id": "emoji",
+    "kind": "structure",
+    "pattern": "\\p{Extended_Pictographic}",
+    "why": "Emoji on a school assignment.",
+    "plain": "(cut it)",
+    "example": "Cells 🦠 are small."
+  },
+  {
+    "id": "exclamation",
+    "kind": "structure",
+    "pattern": "!",
+    "why": "Exclamation marks read as cheerleading on a worksheet.",
+    "plain": "Use a period.",
+    "example": "Cells are small!"
+  },
+  {
+    "id": "not-just-but",
+    "kind": "structure",
+    "pattern": "\\bnot (?:just|only|merely|simply) [^.!?]{1,60}?,? but(?: also)?\\b",
+    "why": "\"Not just X but Y\" contrast frame.",
+    "plain": "Say the one thing plainly.",
+    "example": "Cells are not just small but also busy."
+  },
+  {
+    "id": "rule-of-three",
+    "kind": "structure",
+    "pattern": "\\b[a-z]+(?:ive|ful|ous|ible|able), [a-z]+(?:ive|ful|ous|ible|able),? and [a-z]+(?:ive|ful|ous|ible|able)\\b",
+    "why": "Rule-of-three padding with three stacked adjectives.",
+    "plain": "Keep the one word that matters.",
+    "example": "a creative, thoughtful, and meaningful answer"
+  },
+  {
+    "id": "its-not-about",
+    "kind": "structure",
+    "pattern": "\\bit(?:\\x27s| is) not (?:about|just) [^.!?]{1,60}?[,;] it(?:\\x27s| is)\\b",
+    "why": "\"It is not about X, it is about Y\" frame.",
+    "plain": "Say the one thing plainly.",
+    "example": "It is not about memorizing, it is about thinking."
+  },
+  {
+    "id": "question-answer",
+    "kind": "structure",
+    "pattern": "\\b(?:the answer|the result|the key)\\? [A-Z]",
+    "why": "Self-answered rhetorical question.",
+    "plain": "State it.",
+    "example": "The result? Moose numbers fell."
+  },
+  {
+    "id": "colon-reveal",
+    "kind": "structure",
+    "pattern": "\\bhere\\x27s (?:the thing|why|how|what)\\b",
+    "why": "Reveal setup phrase.",
+    "plain": "(cut it)",
+    "example": "Here's why the moose fell."
+  }
+]

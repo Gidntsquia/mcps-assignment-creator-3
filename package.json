@@ -1,0 +1,14 @@
+{
+  "name": "mcps-assignment-creator",
+  "version": "0.1.0",
+  "description": "Claude Code skill that writes MCPS middle school science assignments with plain wording.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "validate": "node scripts/validate.mjs",
+    "flag": "node scripts/flag.mjs"
+  },
+  "license": "MIT"
+}

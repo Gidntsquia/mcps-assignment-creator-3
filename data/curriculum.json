@@ -1,0 +1,92 @@
+{
+  "source_url": "https://www.montgomeryschoolsmd.org/curriculum/science/ms/",
+  "retrieved": "2026-12-07",
+  "note": "Unit names, topics and Performance Expectations from the MCPS Middle School Science Curriculum page. HS-PS2-3, listed on that page for grade 8 unit 3, is left out because it is a high school code.",
+  "grades": {
+    "6": {
+      "course": "Investigations in Earth Science",
+      "units": [
+        {
+          "name": "Our Watershed, Our World",
+          "topics": ["watersheds", "Chesapeake Bay", "water quality testing", "spheres of Earth", "limiting factors", "biodiversity as a sign of watershed health", "lab safety"],
+          "ngss": ["MS-ESS3-3", "MS-LS2-1"]
+        },
+        {
+          "name": "Atmospheric Phenomenon",
+          "topics": ["weather and climate", "water cycle", "air pressure", "unequal heating", "ocean currents", "geographic features and climate", "weather data"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ESS2-4", "MS-ESS2-5", "MS-ESS2-6", "MS-ESS3-5"]
+        },
+        {
+          "name": "Dynamic Earth",
+          "topics": ["Earth's interior layers", "plate tectonics and moving continents", "faults and earthquakes", "volcanoes", "weathering and erosion", "natural hazards"],
+          "ngss": ["MS-ESS2-1", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-1", "MS-ESS3-2"]
+        },
+        {
+          "name": "Earth's Geologic Past",
+          "topics": ["minerals and rocks", "rock cycle", "fossil formation", "geologic time scale", "relative age of rock layers", "absolute age dating"],
+          "ngss": ["MS-ESS1-4", "MS-ESS2-2", "MS-ESS2-3", "MS-ESS3-3", "MS-ESS3-4", "MS-LS4-1"]
+        },
+        {
+          "name": "Human Impacts on the Environment",
+          "topics": ["natural resources", "renewable and nonrenewable resources", "land use", "human impact on oceans", "climate change", "sustainability"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ESS3-1", "MS-ESS3-3", "MS-ESS3-4", "MS-PS1-2"]
+        }
+      ]
+    },
+    "7": {
+      "course": "Investigations in Life Science",
+      "units": [
+        {
+          "name": "Cellular Structure and Processes",
+          "topics": ["characteristics of living things", "microscopes", "cell parts and their functions", "cell membrane", "plant and animal cells", "photosynthesis", "cellular respiration", "hydroponics"],
+          "ngss": ["MS-LS1-1", "MS-LS1-2", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-7"]
+        },
+        {
+          "name": "Matter and Energy Flow in Organisms",
+          "topics": ["levels of organization", "tissues", "human body systems", "plant structures", "nervous system and senses", "nutrition and energy use"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3", "MS-LS1-3", "MS-LS1-4", "MS-LS1-5", "MS-LS1-6", "MS-LS1-7", "MS-LS1-8"]
+        },
+        {
+          "name": "Inheritance and Variation of Traits",
+          "topics": ["sexual and asexual reproduction", "animal behavior and reproduction", "heredity", "genotype and phenotype", "mutations", "environment and traits", "selective breeding", "DNA extraction"],
+          "ngss": ["MS-ETS1-1", "MS-LS1-4", "MS-LS1-5", "MS-LS3-1", "MS-LS3-2", "MS-LS4-4", "MS-LS4-5"]
+        },
+        {
+          "name": "Evolutionary Biology",
+          "topics": ["fossil record", "homologous structures", "cladograms", "common ancestry", "DNA electrophoresis", "natural selection", "adaptation"],
+          "ngss": ["MS-ESS1-4", "MS-ESS2-2", "MS-LS4-1", "MS-LS4-2", "MS-LS4-3", "MS-LS4-4", "MS-LS4-5", "MS-LS4-6", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Ecosystems Interactions, Energy, and Dynamics",
+          "topics": ["food webs", "producers, consumers and decomposers", "living and nonliving factors", "matter and energy flow in ecosystems", "predator and prey", "carbon cycle", "limiting factors on populations", "Chesapeake Bay habitats"],
+          "ngss": ["MS-LS1-6", "MS-LS2-1", "MS-LS2-2", "MS-LS2-3", "MS-LS2-4", "MS-LS2-5", "MS-ESS3-3", "MS-ESS3-4"]
+        }
+      ]
+    },
+    "8": {
+      "course": "Investigations in Physical Science",
+      "units": [
+        {
+          "name": "Matter and Its Interactions",
+          "topics": ["measuring matter", "atoms and molecules", "chemical formulas", "pure substances and mixtures", "physical and chemical changes", "conservation of mass", "thermal energy and states of matter", "synthetic materials"],
+          "ngss": ["MS-ETS1-1", "MS-ETS1-2", "MS-PS1-1", "MS-PS1-2", "MS-PS1-3", "MS-PS1-4", "MS-PS1-5", "MS-PS1-6", "MS-PS3-3", "MS-PS3-4"]
+        },
+        {
+          "name": "Wave Energy and Attractive Forces",
+          "topics": ["static electricity", "circuits", "electromagnets and motors", "magnetic strength", "sound waves", "wave properties", "electromagnetic spectrum", "light", "analog and digital signals"],
+          "ngss": ["MS-PS2-3", "MS-PS2-5", "MS-PS3-2", "MS-PS3-5", "MS-PS4-1", "MS-PS4-2", "MS-PS4-3", "MS-ETS1-1", "MS-ETS1-2"]
+        },
+        {
+          "name": "Energy, Forces, and Motion",
+          "topics": ["speed, velocity and acceleration", "motion data", "gravity and friction", "Newton's laws", "momentum and collisions", "potential and kinetic energy", "bottle rockets"],
+          "ngss": ["MS-ETS1-1", "MS-PS2-1", "MS-PS2-2", "MS-PS3-1", "MS-PS3-2"]
+        },
+        {
+          "name": "A Voyage through Space",
+          "topics": ["apparent motion of objects in the sky", "seasons", "tides", "moon phases", "eclipses", "gravity", "solar system formation", "galaxies and stars"],
+          "ngss": ["MS-ESS1-1", "MS-ESS1-2", "MS-ESS1-3", "MS-ESS2-1", "MS-PS1-4", "MS-PS2-4", "MS-PS2-5", "MS-ETS1-1", "MS-ETS1-2", "MS-ETS1-3"]
+        }
+      ]
+    }
+  }
+}

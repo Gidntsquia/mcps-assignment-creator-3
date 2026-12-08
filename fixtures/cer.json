@@ -1,0 +1,46 @@
+{
+  "type": "cer",
+  "title": "Wolves and Moose on Isle Royale",
+  "grade": 7,
+  "unit": "Ecosystems Interactions, Energy, and Dynamics",
+  "standard": "MS-LS2-1",
+  "estimated_minutes": 30,
+  "scenario": "Isle Royale is an island in Lake Superior. Moose live there and eat plants, and wolves hunt the moose. Scientists have counted both animals every winter since 1959.",
+  "data_table": {
+    "columns": ["Year", "Wolves", "Moose"],
+    "rows": [
+      ["1980", "50", "664"],
+      ["1985", "22", "1115"],
+      ["1990", "15", "1216"],
+      ["1995", "16", "2117"],
+      ["2000", "29", "850"],
+      ["2005", "30", "540"]
+    ]
+  },
+  "question": "How does the number of wolves affect the number of moose on Isle Royale?",
+  "answer_key": {
+    "claim": "When there are more wolves, there are fewer moose, and when there are fewer wolves, the moose population grows.",
+    "evidence": "In 1980 there were 50 wolves and 664 moose. By 1995 wolves dropped to 16 and moose rose to 2117. When wolves rose to 30 in 2005, moose fell to 540.",
+    "reasoning": "Wolves are predators that eat moose. More wolves means more moose are killed, so the moose population goes down. Fewer wolves means more moose survive and have young."
+  },
+  "rubric": [
+    {
+      "criterion": "Claim",
+      "meets": "States how wolf numbers affect moose numbers in one clear sentence.",
+      "partly": "States a relationship but it is unclear or only half right.",
+      "not_yet": "No claim, or the claim does not answer the question."
+    },
+    {
+      "criterion": "Evidence",
+      "meets": "Uses at least two pairs of numbers from the table that support the claim.",
+      "partly": "Uses one pair of numbers, or numbers that do not match the claim.",
+      "not_yet": "Uses no data from the table."
+    },
+    {
+      "criterion": "Reasoning",
+      "meets": "Explains the predator and prey link and ties it back to the evidence.",
+      "partly": "Mentions predators or prey but does not connect it to the data.",
+      "not_yet": "No scientific reason is given."
+    }
+  ]
+}

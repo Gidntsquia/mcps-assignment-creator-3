@@ -1,0 +1,47 @@
+{
+  "type": "quiz",
+  "title": "Forces and Motion Quiz",
+  "grade": 8,
+  "unit": "Energy, Forces, and Motion",
+  "standard": "MS-PS2-2",
+  "estimated_minutes": 25,
+  "items": [
+    {
+      "prompt": "A box sits still on the floor. Two students push on it from opposite sides with 20 N each. What happens to the box?",
+      "choices": ["It stays still", "It moves left", "It moves right", "It speeds up"],
+      "answer": "It stays still. The forces are balanced, so the net force is 0 N."
+    },
+    {
+      "prompt": "The same push is used on an empty cart and on a cart full of books. Which cart speeds up more?",
+      "choices": ["The empty cart", "The full cart", "Both the same", "Neither moves"],
+      "answer": "The empty cart. With the same force, the object with less mass has a greater acceleration."
+    },
+    {
+      "prompt": "A skateboarder rolls on flat ground and slowly comes to a stop. What force slows the skateboard down?",
+      "choices": ["Friction", "Magnetism", "Gravity pulling forward", "The skateboarder's weight pushing forward"],
+      "answer": "Friction. Friction between the wheels, the ground and the air acts against the motion."
+    },
+    {
+      "prompt": "A 10 kg wagon is pulled with a net force of 30 N. What is its acceleration? Show your work.",
+      "answer": "a = F / m = 30 N / 10 kg = 3 m/s squared."
+    },
+    {
+      "prompt": "A student says a ball thrown straight up keeps moving up because the force from the hand is still pushing it. Is the student right? Explain using forces.",
+      "answer": "No. Once the ball leaves the hand, the hand no longer pushes it. The ball keeps moving because of inertia, and gravity slows it down until it stops and falls."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Calculation (question 4)",
+      "meets": "Uses a = F / m with the right numbers and units and gets 3 m/s squared.",
+      "partly": "Sets up a = F / m but makes a math or unit mistake.",
+      "not_yet": "Does not use force and mass to find acceleration."
+    },
+    {
+      "criterion": "Explanation (question 5)",
+      "meets": "Says the hand no longer pushes, names inertia, and says gravity slows the ball.",
+      "partly": "Says the student is wrong and names one of inertia or gravity.",
+      "not_yet": "Agrees with the student or gives no reason."
+    }
+  ]
+}

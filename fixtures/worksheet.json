@@ -1,0 +1,36 @@
+{
+  "type": "worksheet",
+  "title": "Rock Layers and Relative Age Practice",
+  "grade": 6,
+  "unit": "Earth's Geologic Past",
+  "standard": "MS-ESS1-4",
+  "estimated_minutes": 20,
+  "items": [
+    {
+      "prompt": "In layers of sedimentary rock that have not been disturbed, which layer is the oldest?",
+      "choices": ["The top layer", "The bottom layer", "The middle layer", "The thickest layer"],
+      "answer": "The bottom layer. Sediment settles in order, so the lowest layer formed first."
+    },
+    {
+      "prompt": "A fault cuts through layers A, B and C. Is the fault older or younger than layer C? Explain how you know.",
+      "answer": "Younger. A fault has to cut through rock that is already there, so the layers formed before the fault."
+    },
+    {
+      "prompt": "A trilobite fossil is found in layer D and a fern fossil is found in layer B, which sits above D. Which organism lived first?",
+      "choices": ["The trilobite", "The fern", "They lived at the same time", "You cannot tell from layers"],
+      "answer": "The trilobite. Layer D is lower, so it formed before layer B."
+    },
+    {
+      "prompt": "What is an index fossil, and why do scientists use them to match rock layers in different places?",
+      "answer": "A fossil of an organism that lived for a short time but over a wide area. Finding the same index fossil in two places means those layers are about the same age."
+    },
+    {
+      "prompt": "Magma pushed up into layers E, F and G and cooled. What can you say about the age of the cooled rock compared to layer G?",
+      "answer": "The cooled igneous rock is younger than layer G, because the magma moved into layers that were already there."
+    },
+    {
+      "prompt": "Write the five layers from oldest to youngest: shale on top, sandstone below it, limestone below that, then conglomerate, and granite at the bottom.",
+      "answer": "Granite, conglomerate, limestone, sandstone, shale."
+    }
+  ]
+}

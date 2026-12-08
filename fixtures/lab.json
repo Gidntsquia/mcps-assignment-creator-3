@@ -1,0 +1,72 @@
+{
+  "type": "lab",
+  "title": "Potato Cells in Salt Water",
+  "grade": 7,
+  "unit": "Cellular Structure and Processes",
+  "standard": "MS-LS1-2",
+  "estimated_minutes": 45,
+  "scenario": "A cell membrane lets water move in and out of a cell. Potato pieces are made of plant cells, so they gain or lose water depending on the water around them.",
+  "question": "How does the amount of salt in water change the mass of a potato piece after 30 minutes?",
+  "materials": [
+    "3 potato pieces cut to the same size",
+    "3 clear cups",
+    "Tap water",
+    "Table salt",
+    "Measuring spoon",
+    "Electronic balance",
+    "Paper towels",
+    "Timer"
+  ],
+  "safety": [
+    "Wear goggles while mixing salt water.",
+    "Do not taste anything used in the lab.",
+    "Wipe up spills right away."
+  ],
+  "steps": [
+    "Label the cups 0 spoons, 1 spoon and 3 spoons.",
+    "Pour 100 mL of tap water into each cup.",
+    "Stir the right number of spoons of salt into each cup until it dissolves.",
+    "Pat each potato piece dry, find its mass on the balance, and record it in the table.",
+    "Put one potato piece in each cup and start the timer for 30 minutes.",
+    "Take each piece out, pat it dry, find its mass again, and record it.",
+    "Subtract to find the change in mass for each piece."
+  ],
+  "data_table": {
+    "columns": ["Cup", "Mass before (g)", "Mass after (g)", "Change in mass (g)"],
+    "rows": 3
+  },
+  "items": [
+    {
+      "prompt": "Which potato piece gained mass and which lost mass? Use numbers from your table.",
+      "answer": "The piece in plain water should gain mass and the piece in 3 spoons of salt should lose the most. Answers must use the student's own measured numbers."
+    },
+    {
+      "prompt": "Use the idea of the cell membrane to explain why the potato in the saltiest water changed the way it did.",
+      "answer": "Water moved out of the potato cells through the membrane toward the side with more salt, so the cells lost water and the piece lost mass."
+    },
+    {
+      "prompt": "Name one variable you kept the same in this lab and why it had to stay the same.",
+      "answer": "Any one of: potato size, amount of water, soaking time, or drying method. If it changed, you could not tell whether the salt caused the change in mass."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Data table",
+      "meets": "All masses and changes are recorded with units and the math is right.",
+      "partly": "Most masses are recorded, or one change in mass is wrong.",
+      "not_yet": "Table is missing more than half of the measurements."
+    },
+    {
+      "criterion": "Explanation using the cell membrane",
+      "meets": "Says water moved across the membrane toward more salt and links this to the mass change.",
+      "partly": "Says water moved but does not connect it to the membrane or to the data.",
+      "not_yet": "Does not explain why the mass changed."
+    },
+    {
+      "criterion": "Controlled variable",
+      "meets": "Names a variable kept the same and says why it mattered.",
+      "partly": "Names a variable but does not say why.",
+      "not_yet": "Does not name a variable kept the same."
+    }
+  ]
+}

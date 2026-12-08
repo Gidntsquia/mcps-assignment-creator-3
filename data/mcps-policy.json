@@ -1,0 +1,125 @@
+{
+  "note": "Every rule here was read on an MCPS page. A rule not found on an MCPS page is left out. MCPS Regulation IKB-RA sets no number of minutes for homework, so no minute limit is recorded.",
+  "rules": [
+    {
+      "id": "grading-categories",
+      "topic": "grading",
+      "rule": "Secondary grades have two categories: All Tasks (for example tests, projects, essays) and Practice/Preparation (for example homework, in-class practice).",
+      "quote": "At least 9 All Tasks assignments (e.g., tests, projects, essays); At least 5 Practice/Preparation assignments (e.g., homework, in-class practice)",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-minimum-assignments",
+      "topic": "grading",
+      "rule": "Each marking period must include at least 9 All Tasks assignments and at least 5 Practice/Preparation assignments.",
+      "quote": "Each marking period must include: At least 9 All Tasks assignments ... At least 5 Practice/Preparation assignments",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-50-percent",
+      "topic": "grading",
+      "rule": "Teachers shall not give lower than 50 percent when the student's work shows progress on the standards being assessed. The 50 percent minimum applies to both All Tasks and Practice/Preparation.",
+      "quote": "Teachers shall not assign lower than 50% if the student's work shows evidence of making progress on the relevant standards that are being assessed regardless of product or accuracy.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-practice-completion",
+      "topic": "grading",
+      "rule": "In the Practice/Preparation category, teachers may grade for completion rather than accuracy, depending on the task.",
+      "quote": "In the Practice/Preparation category, teachers may grade for completion rather than accuracy, depending on the task.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/sec-grading-and-reporting-faq.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-reassessment",
+      "topic": "grading",
+      "rule": "Teachers give students at least two reassessment opportunities in the All Tasks category each marking period. Marking period, district and end-of-course assessments and culminating projects may not be reassessed.",
+      "quote": "In all secondary courses, teachers will provide students with at least two reassessment opportunities in the All Tasks category per marking period.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-deadline",
+      "topic": "grading",
+      "rule": "No deadline may be more than 10 school days after the original due date, and late work is not accepted in the final 5 school days of a marking period.",
+      "quote": "No deadline may be longer than 10 school days after the original due date.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-return-work",
+      "topic": "grading",
+      "rule": "Graded work is returned to the student within 10 school days.",
+      "quote": "Graded work will be returned to the student within 10 school days.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/curriculum/grading-and-reporting/regulationika-ra-grading-and-reporting-revisions-sy25-26.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-single-assignment-cap",
+      "topic": "grading",
+      "rule": "Starting in the 2026-2027 school year, no single assignment or assessment may count for more than 20 percent of a marking period grade.",
+      "quote": "No individual assignment or assessment may count for more than 20% of a student's marking period grade.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "grading-ai-use",
+      "topic": "grading",
+      "rule": "Teachers tell students if, when and how AI may be used on lessons and assignments, and may not rely only on AI to grade student work.",
+      "quote": "Teachers will tell students if, when, and how Artificial Intelligence (AI) may be used for lessons and assignments.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-practice-weight",
+      "topic": "homework",
+      "rule": "Starting in the 2026-2027 school year, homework assigned for practice and preparation may count for no more than 10 percent of the marking period grade and is graded for completion.",
+      "quote": "Homework assigned for practice and preparation may account for no more than 10% of the marking period grade and will be graded for completion.",
+      "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/parents/family-resources/grading.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-purpose",
+      "topic": "homework",
+      "rule": "Homework should extend learning or give practice applying concepts first taught in class, give chances for independent work, strengthen concepts and skills, and give chances for enrichment.",
+      "quote": "extend learning and/or provide practice in applying concepts initially presented in the classroom",
+      "source_url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-frequency",
+      "topic": "homework",
+      "rule": "Homework is given 3 to 5 times a week, in an amount suited to students' needs and abilities, and the total load from all of a student's teachers should be reasonable.",
+      "quote": "ensure that the amount of homework (3 to 5 times a week) is appropriate to students' needs and abilities and that the total homework load from all the students' teachers is a reasonable one",
+      "source_url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-length",
+      "topic": "homework",
+      "rule": "The teacher decides the nature and length of homework. The regulation sets no number of minutes per night.",
+      "quote": "The teacher, through control of the teaching/learning situation, can best determine the nature and length of homework assignments.",
+      "source_url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "id": "homework-clear",
+      "topic": "homework",
+      "rule": "Students should understand each homework assignment, how it ties to classwork, and how it will be evaluated; teachers assign at least one homework activity for each unit of study.",
+      "quote": "make sure that the assignments, procedures for accomplishing them, and the due dates are clear",
+      "source_url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/ikbra.pdf",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "category_by_type": {
+    "basis": "grading-categories: MCPS lists homework and in-class practice under Practice/Preparation, and tests, projects and essays under All Tasks.",
+    "worksheet": "Practice/Preparation",
+    "lab": "All Tasks",
+    "quiz": "All Tasks",
+    "cer": "All Tasks"
+  },
+  "homework_minutes_limit": null
+}

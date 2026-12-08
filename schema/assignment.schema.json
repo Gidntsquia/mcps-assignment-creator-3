@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcps-assignment",
+  "title": "MCPS middle school science assignment",
+  "description": "The one schema for an assignment. scripts/validate.mjs checks against it, the first-draft prompt is built from it, and the renderer reads the same field names. Keywords starting with x- are this project's own: x-cap names a word and sentence cap from x-caps, x-ai marks a field the AI writes.",
+  "x-caps": {
+    "title": { "words": 12, "sentences": 1, "label": "title" },
+    "prompt": { "words": 45, "sentences": 3, "label": "question or prompt" },
+    "choice": { "words": 20, "sentences": 3, "label": "answer choice" },
+    "step": { "words": 30, "sentences": 3, "label": "lab step" },
+    "rubric": { "words": 25, "sentences": 3, "label": "rubric cell" },
+    "key": { "words": 40, "sentences": 3, "label": "answer-key entry" },
+    "scenario": { "words": 40, "sentences": 3, "label": "scenario" },
+    "short": { "words": 12, "sentences": 1, "label": "short label" },
+    "cell": { "words": 8, "sentences": 1, "label": "table cell" }
+  },
+  "x-discriminator": "type",
+  "oneOf": [
+    { "$ref": "#/$defs/worksheet" },
+    { "$ref": "#/$defs/lab" },
+    { "$ref": "#/$defs/quiz" },
+    { "$ref": "#/$defs/cer" }
+  ],
+  "$defs": {
+    "title": { "type": "string", "minLength": 3, "x-cap": "title", "x-ai": true, "description": "Plain title naming the topic, such as 'Cell Membrane Lab'." },
+    "grade": { "type": "integer", "minimum": 6, "maximum": 8, "description": "Grade 6, 7 or 8." },
+    "unit": { "type": "string", "minLength": 3, "x-cap": "short", "description": "Unit name exactly as in data/curriculum.json for the grade." },
+    "standard": { "type": "string", "pattern": "^MS-(PS|LS|ESS|ETS)\\d-\\d+$", "description": "One NGSS code listed for the unit in data/curriculum.json." },
+    "minutes": { "type": "integer", "minimum": 5, "maximum": 90, "description": "Estimated minutes a typical student needs. Shown only on the teacher page." },
+    "prompt": { "type": "string", "minLength": 3, "x-cap": "prompt", "x-ai": true },
+    "choice": { "type": "string", "minLength": 1, "x-cap": "choice", "x-ai": true },
+    "key": { "type": "string", "minLength": 1, "x-cap": "key", "x-ai": true },
+    "scenario": { "type": "string", "minLength": 3, "x-cap": "scenario", "x-ai": true, "description": "The facts of one situation, stated plainly. No hook, no story voice." },
+    "short": { "type": "string", "minLength": 1, "x-cap": "short", "x-ai": true },
+    "cell": { "type": "string", "minLength": 1, "x-cap": "cell", "x-ai": true },
+    "item": {
+      "type": "object",
+      "description": "One question. With choices it is multiple choice and answer names the right choice; without choices it is short answer.",
+      "required": ["prompt", "answer"],
+      "additionalProperties": false,
+      "properties": {
+        "prompt": { "$ref": "#/$defs/prompt", "description": "The question the student answers." },
+        "choices": { "type": "array", "minItems": 2, "maxItems": 5, "items": { "$ref": "#/$defs/choice" }, "description": "Answer choices, no letters in front; the page adds A, B, C, D." },
+        "answer": { "$ref": "#/$defs/key", "description": "Answer key entry for the teacher." }
+      }
+    },
+    "rubric": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "description": "Rubric rows for the teacher page. The column headings Meets, Partly meets and Not yet are fixed in the template.",
+      "items": {
+        "type": "object",
+        "required": ["criterion", "meets", "partly", "not_yet"],
+        "additionalProperties": false,
+        "properties": {
+          "criterion": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true, "description": "What is scored." },
+          "meets": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true },
+          "partly": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true },
+          "not_yet": { "type": "string", "minLength": 1, "x-cap": "rubric", "x-ai": true }
+        }
+      }
+    },
+    "worksheet": {
+      "type": "object",
+      "description": "Worksheet / practice: a set of questions.",
+      "required": ["type", "title", "grade", "unit", "standard", "estimated_minutes", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "worksheet" },
+        "title": { "$ref": "#/$defs/title" },
+        "grade": { "$ref": "#/$defs/grade" },
+        "unit": { "$ref": "#/$defs/unit" },
+        "standard": { "$ref": "#/$defs/standard" },
+        "estimated_minutes": { "$ref": "#/$defs/minutes" },
+        "items": { "type": "array", "minItems": 3, "maxItems": 15, "items": { "$ref": "#/$defs/item" } }
+      }
+    },
+    "quiz": {
+      "type": "object",
+      "description": "Quiz / assessment: questions plus a rubric for the short-answer ones.",
+      "required": ["type", "title", "grade", "unit", "standard", "estimated_minutes", "items", "rubric"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "quiz" },
+        "title": { "$ref": "#/$defs/title" },
+        "grade": { "$ref": "#/$defs/grade" },
+        "unit": { "$ref": "#/$defs/unit" },
+        "standard": { "$ref": "#/$defs/standard" },
+        "estimated_minutes": { "$ref": "#/$defs/minutes" },
+        "items": { "type": "array", "minItems": 3, "maxItems": 20, "items": { "$ref": "#/$defs/item" } },
+        "rubric": { "$ref": "#/$defs/rubric" }
+      }
+    },
+    "lab": {
+      "type": "object",
+      "description": "Lab investigation: question, materials, safety, steps, a blank data table, analysis questions and a rubric.",
+      "required": ["type", "title", "grade", "unit", "standard", "estimated_minutes", "question", "materials", "safety", "steps", "data_table", "items", "rubric"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "lab" },
+        "title": { "$ref": "#/$defs/title" },
+        "grade": { "$ref": "#/$defs/grade" },
+        "unit": { "$ref": "#/$defs/unit" },
+        "standard": { "$ref": "#/$defs/standard" },
+        "estimated_minutes": { "$ref": "#/$defs/minutes" },
+        "scenario": { "$ref": "#/$defs/scenario" },
+        "question": { "$ref": "#/$defs/prompt", "description": "The testable question the lab answers." },
+        "materials": { "type": "array", "minItems": 1, "maxItems": 15, "items": { "$ref": "#/$defs/short" } },
+        "safety": { "type": "array", "minItems": 1, "maxItems": 5, "items": { "$ref": "#/$defs/short" } },
+        "steps": { "type": "array", "minItems": 3, "maxItems": 12, "items": { "type": "string", "minLength": 3, "x-cap": "step", "x-ai": true } },
+        "data_table": {
+          "type": "object",
+          "required": ["columns", "rows"],
+          "additionalProperties": false,
+          "description": "A blank table the student fills in. rows is how many empty rows to print.",
+          "properties": {
+            "columns": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/$defs/cell" } },
+            "rows": { "type": "integer", "minimum": 2, "maximum": 12 }
+          }
+        },
+        "items": { "type": "array", "minItems": 2, "maxItems": 8, "items": { "$ref": "#/$defs/item" }, "description": "Analysis questions answered after the lab." },
+        "rubric": { "$ref": "#/$defs/rubric" }
+      }
+    },
+    "cer": {
+      "type": "object",
+      "description": "CER writing task: a scenario and data, one question, and the student writes a claim, evidence and reasoning.",
+      "required": ["type", "title", "grade", "unit", "standard", "estimated_minutes", "scenario", "data_table", "question", "answer_key", "rubric"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "cer" },
+        "title": { "$ref": "#/$defs/title" },
+        "grade": { "$ref": "#/$defs/grade" },
+        "unit": { "$ref": "#/$defs/unit" },
+        "standard": { "$ref": "#/$defs/standard" },
+        "estimated_minutes": { "$ref": "#/$defs/minutes" },
+        "scenario": { "$ref": "#/$defs/scenario" },
+        "data_table": {
+          "type": "object",
+          "required": ["columns", "rows"],
+          "additionalProperties": false,
+          "description": "The data the student uses as evidence, filled in.",
+          "properties": {
+            "columns": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/$defs/cell" } },
+            "rows": { "type": "array", "minItems": 2, "maxItems": 12, "items": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/$defs/cell" } } }
+          }
+        },
+        "question": { "$ref": "#/$defs/prompt", "description": "The question the claim answers." },
+        "answer_key": {
+          "type": "object",
+          "required": ["claim", "evidence", "reasoning"],
+          "additionalProperties": false,
+          "properties": {
+            "claim": { "$ref": "#/$defs/key" },
+            "evidence": { "$ref": "#/$defs/key" },
+            "reasoning": { "$ref": "#/$defs/key" }
+          }
+        },
+        "rubric": { "$ref": "#/$defs/rubric" }
+      }
+    }
+  }
+}
