@@ -142,3 +142,29 @@ test('the command line rejects broken JSON and a top-level array', () => {
   assert.notEqual(run('validate.mjs', '{not json').status, 0);
   assert.notEqual(run('validate.mjs', '[]').status, 0);
 });
+
+test('a field that names points, a due date or a deadline is rejected with its path', () => {
+  const a = fixture('worksheet');
+  a.items[0].prompt = '(5 points) Which layer is oldest? Due date is Friday.';
+  assert.deepEqual(paths(validate(a)), ['items[0].prompt']);
+});
+
+test('each cap is exact: one word over fails and names the field, at the cap passes', () => {
+  const w = (n) => Array(n).fill('rock').join(' ');
+  const cases = [
+    ['lab', (a, v) => (a.steps[1] = v), 'steps[1]', 30],
+    ['quiz', (a, v) => (a.items[0].choices[1] = v), 'items[0].choices[1]', 20],
+    ['quiz', (a, v) => (a.rubric[1].not_yet = v), 'rubric[1].not_yet', 25],
+    ['cer', (a, v) => (a.scenario = v), 'scenario', 40],
+    ['cer', (a, v) => (a.answer_key.evidence = v), 'answer_key.evidence', 40],
+    ['worksheet', (a, v) => (a.items[2].prompt = v), 'items[2].prompt', 45],
+  ];
+  for (const [t, set, path, cap] of cases) {
+    const over = fixture(t);
+    set(over, w(cap + 1));
+    assert.deepEqual(paths(validate(over)), [path], `${path} at ${cap + 1}`);
+    const at = fixture(t);
+    set(at, w(cap));
+    assert.deepEqual(validate(at), [], `${path} at ${cap}`);
+  }
+});

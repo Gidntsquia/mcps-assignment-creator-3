@@ -98,7 +98,7 @@ test('lab sheet has its sections in order and an empty data table with the right
   assert.ok(order.every((i) => i > 0), order.join());
   assert.deepEqual([...order].sort((x, y) => x - y), order);
   assert.match(html, /<ol>(<li>[^<]+<\/li>){7}<\/ol>/);
-  assert.equal((html.match(/<tr class="blank">/g) || []).length, a.data_table.rows);
+  assert.equal((html.match(/<tbody>(.*?)<\/tbody>/s)[1].match(/<tr><td class="blank">/g) || []).length, a.data_table.rows);
   for (const c of a.data_table.columns) assert.ok(html.includes(`<th>${c}</th>`));
 });
 
@@ -170,4 +170,27 @@ test('raw teacher HTML reads "Estimated time: N minutes" with no tag in between'
     assert.match(html, /Grading category:/);
     assert.match(html, /MS-(PS|LS|ESS|ETS)[0-9]-[0-9]+/);
   }
+});
+
+test('render refuses a field with points or a due date and writes nothing', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'mcps-'));
+  const a = fixture('worksheet');
+  a.items[0].prompt = '(5 points) Which layer is oldest? Due date is Friday.';
+  writeFileSync(join(dir, 'w.json'), JSON.stringify(a));
+  const r = spawnSync('node', [join(ROOT, 'scripts/render.mjs'), join(dir, 'w.json'), join(dir, 'out')], { encoding: 'utf8' });
+  assert.notEqual(r.status, 0);
+  assert.match(r.stderr, /items\[0\]\.prompt/);
+  assert.ok(!existsSync(join(dir, 'out')));
+});
+
+test('a hand-edited lab with 6 rows and no scenario prints 6 empty rows and no Background', () => {
+  const a = fixture('lab');
+  delete a.scenario;
+  a.data_table.rows = 6;
+  const html = renderAll(a)['assignment.html'].toString();
+  assert.ok(!html.includes('>Background<'));
+  const body = html.match(/<tbody>(.*?)<\/tbody>/s)[1];
+  const rows = body.match(/<tr>(.*?)<\/tr>/gs);
+  assert.equal(rows.length, 6);
+  assert.ok(rows.every((r) => r.replace(/<[^>]+>/g, '').trim() === ''));
 });

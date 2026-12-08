@@ -55,3 +55,9 @@ test('each hit names its field path, the matched words and the tell', () => {
     ['rubric[0].meets', '—', 'em-dash'],
   ]);
 });
+
+test('an emoji in a rubric cell is flagged with the cell path', () => {
+  const a = fixture('quiz');
+  a.rubric[0].partly = 'Finds the net force \u{1F680}';
+  assert.ok(flag(a).some((h) => h.path === 'rubric[0].partly' && h.tell === 'emoji'));
+});
