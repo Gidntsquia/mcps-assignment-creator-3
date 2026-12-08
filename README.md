@@ -70,7 +70,8 @@ node scripts/render.mjs out/cell-lab/assignment.json out/cell-lab
    normal case.
 3. Runs the validator (`scripts/validate.mjs`) and the word-list flagger (`scripts/flag.mjs`).
 4. Runs the critic agent, `.claude/agents/ai-prose-checker.md`, which lists every AI-prose instance as field,
-   quoted words and tell. Findings that do not quote words actually in the field are dropped.
+   quoted words and tell. No finding is dropped: one whose quote is not in the field still goes back for a
+   rewrite, and one that names no real field sends the whole assignment back.
 5. If anything is flagged, sends only the flagged fields and their findings back to the AI for a rewrite, then
    returns to step 3.
 

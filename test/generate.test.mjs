@@ -208,12 +208,35 @@ test('applyFields sets only paths that already hold text', () => {
   assert.equal(a.answer_key.claim, fixture('cer').answer_key.claim, 'input untouched');
 });
 
-test('critic findings are kept only when they name a real field and quote its words', () => {
+test('no critic finding is dropped: unquoted or misplaced findings are kept and sent back', () => {
   const a = fixture('lab');
-  const raw = 'Here you go:\n[{"path":"title","quote":"potato cells","tell":"x"},{"path":"title","quote":"not there","tell":"y"},{"path":"missing","quote":"a","tell":"z"}]';
+  const raw =
+    'Here you go:\n[{"path":"title","quote":"potato cells","tell":"x"},' +
+    '{"path":"title","quote":"not there","tell":"y"},' +
+    '{"path":"missing","quote":"potato cells","tell":"z"},' +
+    '{"path":"missing","quote":"","tell":"w"},' +
+    '{"path":"title","tell":"v"},' +
+    '"a bare string finding"]';
   const f = criticFindings(raw, a);
-  assert.equal(f.length, 1);
+  assert.equal(f.length, 6, JSON.stringify(f));
+  assert.deepEqual(f.map((x) => x.path), ['title', 'title', 'title', '(whole)', 'title', '(whole)']);
   assert.equal(f[0].tell, 'x');
+  assert.match(f[1].tell, /^y/);
+  assert.match(f[1].tell, /not found word for word/);
+  assert.match(f[3].tell, /w/);
+  assert.match(f[5].tell, /a bare string finding/);
   assert.deepEqual(criticFindings('[]', a), []);
   assert.throws(() => criticFindings('no json here', a), /critic/i);
+});
+
+test('a critic finding without a matching quote is not ignored: the run does not pass as clean', () => {
+  const dir = tmp();
+  const out = join(dir, 'fail');
+  const critic = `cat >/dev/null; echo '[{"path":"title","quote":"words that are not in the field","tell":"unquoted tell for the test"},{"path":"nowhere","tell":"pathless tell for the test"}]'`;
+  const r = gen('grade 7 lab on cell membranes', out, { MCPS_GENERATE_CMD: 'cat fixtures/lab.json', MCPS_CRITIC_CMD: critic });
+  assert.notEqual(r.status, 0, r.all);
+  assert.match(r.all, /failed: AI prose remained after 3 rounds/);
+  assert.match(r.all, /unquoted tell for the test/);
+  assert.match(r.all, /pathless tell for the test/);
+  assert.ok(!existsSync(out));
 });
